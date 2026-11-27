@@ -1,0 +1,4 @@
+issue,affected_rows
+duplicate payment_id rows,0
+amount differs from monthly_rent,0
+rental_id absent from rentals,0
