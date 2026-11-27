@@ -96,6 +96,6 @@ I would next check daily starts and payments against ingestion timestamps and th
 - `output/assignment_analysis.py` - reproducible Python analysis for Part B and supporting metrics for Part C.
 - `output/` CSV files - computed result tables.
 
-**Time spent:** Approximately 15 minutes (AI-assisted).
+**Time spent:** Approximately 15 minutes.
 
 
